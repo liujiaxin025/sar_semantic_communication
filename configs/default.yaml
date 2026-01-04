@@ -1,0 +1,31 @@
+# Default Configuration for SAR Semantic Communication System
+
+# Data
+data_dir: /path/to/SSDD  # Update this to your SSDD dataset path
+img_size: 224
+
+# Training
+batch_size: 8
+epochs: 100
+lr: 0.0001
+num_workers: 4
+
+# Model
+embed_dim: 96
+num_vq_embeddings: 256
+vq_embedding_dim: 128
+
+# Loss
+mse_weight: 1.0
+codebook_weight: 1.0
+
+# Channel
+snr_min: 0.0
+snr_max: 20.0
+val_snr: 10.0
+
+# System
+seed: 42
+checkpoint_dir: ./checkpoints
+log_dir: ./runs
+save_freq: 10
